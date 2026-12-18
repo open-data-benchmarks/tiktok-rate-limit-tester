@@ -3,9 +3,10 @@
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/tiktok-rate-limit-tester/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/tiktok-rate-limit-tester)
 [![npm](https://img.shields.io/npm/v/tiktok-rate-limit-tester)](https://www.npmjs.com/package/tiktok-rate-limit-tester)
 [![PyPI](https://img.shields.io/pypi/v/tiktok-rate-limit-tester)](https://pypi.org/project/tiktok-rate-limit-tester/)
+[![CI](https://github.com/open-data-benchmarks/tiktok-rate-limit-tester/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/tiktok-rate-limit-tester/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-[English Documentation](README.md)
+[English](./README.md) · **中文** · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
 
 零依赖 **TikTok API / TikTok 爬虫排障** MCP Server 与 CLI 工具：离线解析 19 位 Snowflake 视频发布时间戳，精准诊断 HTTP `429` / `403` / `X-Bogus` / `X-Gnarly` / `msToken` 签名失效、`2483` 滑块验证及 `statusCode 10202/10216/10221`，检测限流响应头，并按月核算 USD 调用成本。
 
