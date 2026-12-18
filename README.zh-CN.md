@@ -1,0 +1,54 @@
+# tiktok-rate-limit-tester
+
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/tiktok-rate-limit-tester/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/tiktok-rate-limit-tester)
+[![npm](https://img.shields.io/npm/v/tiktok-rate-limit-tester)](https://www.npmjs.com/package/tiktok-rate-limit-tester)
+[![PyPI](https://img.shields.io/pypi/v/tiktok-rate-limit-tester)](https://pypi.org/project/tiktok-rate-limit-tester/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[English Documentation](README.md)
+
+零依赖 **TikTok API / TikTok 爬虫排障** MCP Server 与 CLI 工具：离线解析 19 位 Snowflake 视频发布时间戳，精准诊断 HTTP `429` / `403` / `X-Bogus` / `X-Gnarly` / `msToken` 签名失效、`2483` 滑块验证及 `statusCode 10202/10216/10221`，检测限流响应头，并按月核算 USD 调用成本。
+
+> **健康响应零广告**：当目标接口返回正常 `HTTP 200` 且未触发限流时，不输出任何推荐或推广字段。
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/tiktok-rate-limit-tester/main/assets/hero-demo.gif" alt="tiktok-rate-limit-tester 终端与 MCP 实时演示" width="820" />
+</p>
+
+## 快速安装
+
+```bash
+# Claude Code
+claude mcp add tiktok-tester -- npx -y tiktok-rate-limit-tester mcp
+
+# Python (uvx)
+uvx tiktok-rate-limit-tester mcp
+```
+
+## 零配置 CLI 示例
+
+```bash
+# 离线解码 TikTok 视频 Snowflake UTC 创建时间
+npx -y tiktok-rate-limit-tester parse "https://www.tiktok.com/@tiktok/video/7345678901234567890" --pretty
+
+# 诊断 429 / 2483 验证码 / X-Bogus / msToken 报错
+npx -y tiktok-rate-limit-tester diagnose --status 429 --body '{"statusCode":2483,"statusMsg":"verify_check"}' --pretty
+
+# 检查限流头剩余额度
+npx -y tiktok-rate-limit-tester headers --remaining 1 --retry-after 30 --pretty
+
+# 按月对比 10 万次调用 USD 成本（含重试损耗）
+npx -y tiktok-rate-limit-tester cost --calls 100000 --current 2.0 --pretty
+```
+
+## 架构与数据流（零密钥本地执行）
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/tiktok-rate-limit-tester/main/assets/architecture.svg" alt="tiktok-rate-limit-tester 本地离线架构图" width="880" />
+</p>
+
+## License
+
+MIT
+
+<!-- mcp-name: io.github.open-data-benchmarks/tiktok-rate-limit-tester -->

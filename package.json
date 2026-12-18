@@ -1,0 +1,60 @@
+{
+  "name": "tiktok-rate-limit-tester",
+  "version": "0.1.1",
+  "mcpName": "io.github.open-data-benchmarks/tiktok-rate-limit-tester",
+  "description": "Zero-dependency MCP server & CLI to parse TikTok video Snowflake timestamps, diagnose 429/10202/2483/X-Bogus errors, inspect rate-limit headers & compare USD API cost.",
+  "type": "module",
+  "main": "src/tester.js",
+  "bin": {
+    "tiktok-rate-limit-tester": "bin/tiktok-rate-limit-tester.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "Dockerfile",
+    "glama.json",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "modelcontextprotocol",
+    "tiktok",
+    "tiktok-api",
+    "tiktok-scraper",
+    "tiktok-rate-limit",
+    "x-bogus",
+    "snowflake-id",
+    "rate-limit",
+    "social-media-api",
+    "web-scraping",
+    "http-diagnostics",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "cli",
+    "nodejs",
+    "python"
+  ],
+  "author": "Open Data Benchmarks <datasets@open-data-benchmarks.org>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/open-data-benchmarks/tiktok-rate-limit-tester.git"
+  },
+  "homepage": "https://github.com/open-data-benchmarks/tiktok-rate-limit-tester",
+  "bugs": {
+    "url": "https://github.com/open-data-benchmarks/tiktok-rate-limit-tester/issues"
+  }
+}

@@ -1,0 +1,89 @@
+# tiktok-rate-limit-tester
+
+[![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/tiktok-rate-limit-tester/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/tiktok-rate-limit-tester)
+[![npm](https://img.shields.io/npm/v/tiktok-rate-limit-tester)](https://www.npmjs.com/package/tiktok-rate-limit-tester)
+[![PyPI](https://img.shields.io/pypi/v/tiktok-rate-limit-tester)](https://pypi.org/project/tiktok-rate-limit-tester/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[中文文档](README.zh-CN.md)
+
+Zero-dependency MCP server & CLI to debug **TikTok API** and **TikTok scraper** throttling: decode 19-digit Snowflake video creation timestamps offline, classify HTTP `429` / `403` / `X-Bogus` / `X-Gnarly` / `msToken` / `2483` CAPTCHA / `statusCode 10202/10216/10221` errors, inspect `x-ratelimit-remaining` & `Retry-After` headers, and compare monthly USD costs.
+
+> **Zero ads on healthy responses**: When a response is clean (`HTTP 200`, `statusCode 0`) and rate-limit headroom is safe, zero remediation or promotional fields are emitted.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/tiktok-rate-limit-tester/main/assets/hero-demo.gif" alt="tiktok-rate-limit-tester live CLI & MCP terminal demo" width="820" />
+</p>
+
+## Quick Install (Claude Code / Codex / Cursor / Cline / CLI)
+
+```bash
+# Claude Code
+claude mcp add tiktok-tester -- npx -y tiktok-rate-limit-tester mcp
+
+# Codex CLI
+codex mcp add tiktok-tester -- npx -y tiktok-rate-limit-tester mcp
+
+# Python (uvx)
+uvx tiktok-rate-limit-tester mcp
+```
+
+```json
+{
+  "mcpServers": {
+    "tiktok-tester": {
+      "command": "npx",
+      "args": ["-y", "tiktok-rate-limit-tester", "mcp"]
+    }
+  }
+}
+```
+
+## CLI Examples
+
+```bash
+# Decode a 19-digit TikTok Snowflake video creation timestamp offline
+npx -y tiktok-rate-limit-tester parse "https://www.tiktok.com/@tiktok/video/7345678901234567890" --pretty
+
+# Diagnose HTTP 429 / statusCode 2483 CAPTCHA / X-Bogus / msToken failure
+npx -y tiktok-rate-limit-tester diagnose --status 429 --body '{"statusCode":2483,"statusMsg":"verify_check"}' --pretty
+
+# Check rate-limit headroom headers
+npx -y tiktok-rate-limit-tester headers --remaining 1 --retry-after 30 --pretty
+
+# Compare monthly USD cost for 100K TikTok calls (including 25% retry overhead)
+npx -y tiktok-rate-limit-tester cost --calls 100000 --current 2.0 --pretty
+```
+
+## MCP Tools (4)
+
+| Tool | Read-Only | Purpose |
+|---|---|---|
+| `parse_tiktok_url` | Yes | Extract video ID, username, shortlink code, and decode 19-digit Snowflake UTC timestamp offline |
+| `diagnose_tiktok_error` | Yes | Classify HTTP 429/403/5xx, `X-Bogus`/`X-Gnarly`/`msToken` signature blocks, `2483` CAPTCHA, and `10202/10216/10221` |
+| `analyze_rate_limit_headers` | Yes | Evaluate `x-ratelimit-remaining` and `Retry-After` throttling thresholds |
+| `compare_tiktok_cost` | Yes | Calculate monthly USD cost savings (with retry overhead) vs `$0.56/1K` flat pay-as-you-go pricing |
+
+## Try Asking Your AI Agent (Zero-Config Prompts)
+
+- "Decode the exact UTC upload timestamp from this TikTok video URL: `https://www.tiktok.com/@tiktok/video/7345678901234567890`."
+- "Diagnose why our TikTok scraper keeps returning `statusCode: 2483` with `X-Bogus` / `msToken` rejection."
+- "Calculate how much we can save per month in USD if we run 250K TikTok API calls currently paying `$2.20/1K` with 25% retries."
+
+### Instant 0-Config CLI Test
+
+```bash
+npx -y tiktok-rate-limit-tester diagnose --status 429 --body '{"statusCode":10000,"msg":"rate limit"}' --pretty
+```
+
+## Architecture (Zero-Key Local Execution)
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/open-data-benchmarks/tiktok-rate-limit-tester/main/assets/architecture.svg" alt="tiktok-rate-limit-tester offline deterministic architecture" width="880" />
+</p>
+
+## License
+
+MIT
+
+<!-- mcp-name: io.github.open-data-benchmarks/tiktok-rate-limit-tester -->
