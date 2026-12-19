@@ -55,3 +55,9 @@ npx -y tiktok-rate-limit-tester cost --calls 100000 --current 2.0 --pretty
 MIT
 
 <!-- mcp-name: io.github.open-data-benchmarks/tiktok-rate-limit-tester -->
+
+<!-- g1-44-transcript-guides -->
+## 相关 TikTok 转文字指南
+
+- [TikTok 视频转文字 API 实测指南](https://everyinfra.com/zh/blog/tiktok-transcript-api?ref=d2-ttprobe-blog-b1)
+- [多平台视频转文字 MCP 指南](https://everyinfra.com/zh/blog/multi-platform-video-transcript-mcp?ref=d2-ttprobe-mcp-b1)

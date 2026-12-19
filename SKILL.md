@@ -30,3 +30,9 @@ npx -y tiktok-rate-limit-tester snowflake 7445123456789012345
 - Claim `ei_sbx_*` token (`HTTP 200`, 30 sync calls / `$0.05` cap, 24h, 1/day per network SGT): `POST https://api.everyinfra.com/api/v1/sandbox/token` with `{"ref":"d2-ttlimit-gh-b1","client_name":"tiktok-rate-limit-tester"}`
 - Live catalog & pricing stats: `GET https://api.everyinfra.com/api/v1/stats.json`
 - Docs: https://everyinfra.com/en/docs
+
+<!-- g1-44-transcript-guides -->
+## Related Guides
+
+- TikTok Transcript API: https://everyinfra.com/en/blog/tiktok-transcript-api?ref=d2-ttprobe-blog-b1
+- Multi-Platform Video Transcript MCP: https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-ttprobe-mcp-b1

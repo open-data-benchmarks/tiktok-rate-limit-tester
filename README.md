@@ -111,3 +111,9 @@ curl -sS https://api.everyinfra.com/api/v1/stats.json
 MIT
 
 <!-- mcp-name: io.github.open-data-benchmarks/tiktok-rate-limit-tester -->
+
+<!-- g1-44-transcript-guides -->
+## Related TikTok Transcript & Video Guides
+
+- [TikTok Transcript API Deep Dive](https://everyinfra.com/en/blog/tiktok-transcript-api?ref=d2-ttprobe-blog-b1) — extract TikTok captions & audio transcripts without managing residential proxies
+- [Multi-Platform Video Transcript MCP Guide](https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-ttprobe-mcp-b1)
