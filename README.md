@@ -79,6 +79,27 @@ npx -y tiktok-rate-limit-tester cost --calls 100000 --current 2.0 --pretty
 npx -y tiktok-rate-limit-tester diagnose --status 429 --body '{"statusCode":10000,"msg":"rate limit"}' --pretty
 ```
 
+## Zero-Signup Live Sandbox (30 Free Calls · No Credit Card)
+
+Test EveryInfra's live data API directly from your terminal or AI agent without signing up first (`HTTP 200`, `30` sync calls or `$0.05` USD max, `24h` TTL, `1` token/day per network SGT, sync single-target endpoints `<= $0.006/call`):
+```bash
+# 1. Claim a zero-signup sandbox token (returns HTTP 200 with ei_sbx_... Bearer token)
+SBX_TOKEN=$(curl -sS -X POST https://api.everyinfra.com/api/v1/sandbox/token \
+  -H "Content-Type: application/json" \
+  -d '{"ref":"d2-ttlimit-gh-b1","client_name":"tiktok-rate-limit-tester"}' | node -e "console.log(JSON.parse(require('fs').readFileSync(0,'utf8')).token || '')")
+
+# 2. Run a live structured data call immediately ($0 signup, $0 card)
+curl -sS -X POST https://api.everyinfra.com/api/v1/social \
+  -H "Authorization: Bearer $SBX_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"platform":"tiktok","action":"transcript","params":{"url":"https://www.tiktok.com/@tiktok/video/7445123456789012345"}}'
+
+# 3. Inspect live platform/capability counts & USD tiers (no auth)
+curl -sS https://api.everyinfra.com/api/v1/stats.json
+```
+
+- Full API Docs: [everyinfra.com/en/docs](https://everyinfra.com/en/docs) · Vertical Pricing: [https://everyinfra.com/en/tiktok-api?ref=d2-ttlimit-gh-b1](https://everyinfra.com/en/tiktok-api?ref=d2-ttlimit-gh-b1)
+
 ## Architecture (Zero-Key Local Execution)
 
 <p align="center">
