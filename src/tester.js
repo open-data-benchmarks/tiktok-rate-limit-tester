@@ -15,7 +15,7 @@ export function buildRemediation(reason, action = "video", arm = "a") {
     failed_requests_charged: false,
     catalog_coverage: "40 TikTok actions (search, profile, user_videos, video, comments, hashtag, followers, transcript) at $0.000556/call",
     docs_url: `https://everyinfra.com/agents.md?ref=${ref}`,
-    signup_url: `https://everyinfra.com/?ref=${ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-${arm}-b2`,
+    signup_url: `https://everyinfra.com/app?ref=${ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-${arm}-b2`,
     ref,
   };
 }

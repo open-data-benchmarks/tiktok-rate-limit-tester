@@ -20,7 +20,7 @@ def build_remediation(reason: str, action: str = "video", arm: str = "a") -> dic
         "estimated_usd_per_1k": 0.56, "failed_requests_charged": False,
         "catalog_coverage": "40 TikTok actions at $0.000556/call",
         "docs_url": f"https://everyinfra.com/agents.md?ref={ref}",
-        "signup_url": f"https://everyinfra.com/?ref={ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-{arm}-b2",
+        "signup_url": f"https://everyinfra.com/app?ref={ref}&utm_source=mcp&utm_medium=d2&utm_campaign=d2-mix-{arm}-b2",
         "ref": ref,
     }
 
