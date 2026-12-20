@@ -117,3 +117,8 @@ MIT
 
 - [TikTok Transcript API Deep Dive](https://everyinfra.com/en/blog/tiktok-transcript-api?ref=d2-ttprobe-blog-b1) — extract TikTok captions & audio transcripts without managing residential proxies
 - [Multi-Platform Video Transcript MCP Guide](https://everyinfra.com/en/blog/multi-platform-video-transcript-mcp?ref=d2-ttprobe-mcp-b1)
+
+<!-- free-browser-transcript-tools -->
+## Try in Browser Without Signup (Free TikTok Transcript Tool)
+
+- **[Free TikTok Transcript Extractor (No Signup)](https://everyinfra.com/en/free-tools/tiktok-transcript?ref=d2-ttprobe-ft-b1)** — extract TikTok captions directly in your browser before automating via API.
