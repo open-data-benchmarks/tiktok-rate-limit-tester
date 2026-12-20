@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · **日本語** · [Русский](./README.ru.md) · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-ttlimit-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`） · [APIドキュメント](https://everyinfra.com/en/docs?ref=d2-ttlimit-ja-b1)
+
 > **TikTok API / スクレイパー 429・2483・X-Bogus 診断＆19 桁 Snowflake 時刻デコーダー MCP & CLI**
 
 **TikTok** 動画の 19 桁 Snowflake ID から正確な投稿時刻をオフライン復元し、HTTP `429`・エラーコード `10202`/`2483`・`X-Bogus`/`X-Gnarly`/`msToken` 署名エラーおよびレート制限ヘッダーを解析します。

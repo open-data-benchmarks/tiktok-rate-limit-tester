@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · **Español**
 
+
+<!-- direct-app-cta -->
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-ttlimit-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/en/docs?ref=d2-ttlimit-es-b1)
+
 > **Depurador de límites de TikTok API (429 / 2483 / X-Bogus) y decodificador Snowflake ID — MCP y CLI**
 
 Decodifica offline marcas de tiempo desde Snowflake IDs de 19 dígitos de **TikTok**, diagnostica errores `429`, códigos `10202`/`2483`, firmas `X-Bogus`/`X-Gnarly`/`msToken` y cabeceras de rate-limit.

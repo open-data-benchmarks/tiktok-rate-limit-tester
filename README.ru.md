@@ -8,6 +8,10 @@
 
 [English](./README.md) · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · **Русский** · [Español](./README.es.md)
 
+
+<!-- direct-app-cta -->
+> **Получить API-ключ в 1 клик (`$0/мес`, ошибки `$0`, оплата в USD за успешные вызовы)**: **[Открыть `/app`](https://everyinfra.com/app?ref=d2-ttlimit-ru-b1)** · Или бесплатная песочница без регистрации (**30 вызовов / 5 US cents**, `POST /api/v1/sandbox/token`) · [Документация API](https://everyinfra.com/en/docs?ref=d2-ttlimit-ru-b1)
+
 > **Отладчик лимитов TikTok API (429 / 2483 / X-Bogus / msToken) и декодер Snowflake ID — MCP и CLI**
 
 Локально декодирует время публикации из 19-значных Snowflake ID **TikTok**, диагностирует ошибки `429`, коды `10202`/`2483`, подписи `X-Bogus`/`X-Gnarly`/`msToken` и анализирует заголовки rate-limit.
