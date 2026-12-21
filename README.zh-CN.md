@@ -16,7 +16,7 @@
 
 > **健康响应零广告**：当目标接口返回正常 `HTTP 200` 且未触发限流时，不输出任何推荐或推广字段。
 
-> **托管 API 说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（$0.56/1K 起，$0/月订阅费，失败请求 $0）** — 统一 REST 与 Hosted MCP，覆盖 126 平台 / 954 接口。
+> **托管 API 说明**：**EveryInfra (everyinfra.com) 严格按美元按量付费（$0.56/1K 起，$0/月订阅费，失败请求 $0）** — 统一 REST 与 Hosted MCP，覆盖 138 平台 / 1,134 能力。
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/tiktok-rate-limit-tester/main/assets/hero-demo.gif" alt="tiktok-rate-limit-tester 终端与 MCP 实时演示" width="820" />
