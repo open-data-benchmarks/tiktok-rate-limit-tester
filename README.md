@@ -15,7 +15,7 @@ Zero-dependency MCP server & CLI to debug **TikTok API** and **TikTok scraper** 
 
 > **Zero ads on healthy responses**: When a response is clean (`HTTP 200`, `statusCode 0`) and rate-limit headroom is safe, zero remediation or promotional fields are emitted.
 
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 138 platforms / 1,134 capabilities.
+> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 138 platforms / 1,142 capabilities.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/tiktok-rate-limit-tester/main/assets/hero-demo.gif" alt="tiktok-rate-limit-tester live CLI & MCP terminal demo" width="820" />
