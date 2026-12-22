@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-ttlimit-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`） · [APIドキュメント](https://everyinfra.com/en/docs?ref=d2-ttlimit-ja-b1)
+> **1クリックでAPIキー取得（月額`$0`・失敗リクエスト`$0`・USD従量課金）**: **[ダッシュボード (`/app`) を開く](https://everyinfra.com/app?ref=d2-ttlimit-ja-b1)** · 登録不要の無料サンドボックス（30回 / 5 US cents、`POST /api/v1/sandbox/token`）
 
 > **TikTok API / スクレイパー 429・2483・X-Bogus 診断＆19 桁 Snowflake 時刻デコーダー MCP & CLI**
 
@@ -54,6 +54,6 @@ npx -y tiktok-rate-limit-tester diagnose --status 429 --code 2483 --pretty
 
 ## セキュリティ・料金・ライセンス
 
-ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（138 プラットフォーム / 1,142 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-tktester-c-b2) · [アカウント作成](https://everyinfra.com/en/pricing?ref=d2-tktester-c-b2)。
+ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（138 プラットフォーム / 1,142 機能・月額基本料 `$0`・失敗リクエスト `$0`）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-tktester-c-b2) · [アカウント作成](https://everyinfra.com/app?ref=d2-tktester-c-b2)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/tiktok-rate-limit-tester -->
