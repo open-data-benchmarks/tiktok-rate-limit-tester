@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-ttlimit-es-b1)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/app?ref=d2-ttlimit-es-b1)
+> **Obtén tu API Key en 1 clic (`$0/mes`, llamadas fallidas `$0`, pago por uso en USD)**: **[Abrir `/app`](https://everyinfra.com/app?ref=d2-ttlimit-es-b1&ui_locales=en)** · O prueba sin registro con **30 llamadas / 5 US cents** (`POST /api/v1/sandbox/token`) · [Documentación API](https://everyinfra.com/app?ref=d2-ttlimit-es-b1&ui_locales=en)
 
 > **Depurador de límites de TikTok API (429 / 2483 / X-Bogus) y decodificador Snowflake ID — MCP y CLI**
 
@@ -54,6 +54,6 @@ npx -y tiktok-rate-limit-tester diagnose --status 429 --code 2483 --pretty
 
 ## Seguridad, precios en USD y licencia
 
-Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (138 plataformas / 1,142 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-tktester-c-b2) · [Crear cuenta](https://everyinfra.com/app?ref=d2-tktester-c-b2).
+Cero dependencias en tiempo de ejecución, cero recolección de credenciales, licencia MIT (ver [SECURITY.md](./SECURITY.md)). Catálogo API en USD pago por uso (138 plataformas / 1,142 capacidades, mínimo `$0/mes`, fallos `$0`): [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-tktester-c-b2) · [Crear cuenta](https://everyinfra.com/app?ref=d2-tktester-c-b2&ui_locales=en).
 
 <!-- mcp-name: io.github.open-data-benchmarks/tiktok-rate-limit-tester -->

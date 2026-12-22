@@ -10,7 +10,7 @@
 
 
 <!-- direct-app-cta -->
-> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-ttlimit-zh-b1) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
+> **1-Click 获取 API Key（`$0` 月租 · 失败请求 `$0` · 美元按量计费）**：[**打开控制台 `/app`**](https://everyinfra.com/app?ref=d2-ttlimit-zh-b1&ui_locales=en) · 或免注册领 **30 次 / 5 US cents** 沙盒令牌（`POST /api/v1/sandbox/token`）
 
 零依赖 **TikTok API / TikTok 爬虫排障** MCP Server 与 CLI 工具：离线解析 19 位 Snowflake 视频发布时间戳，精准诊断 HTTP `429` / `403` / `X-Bogus` / `X-Gnarly` / `msToken` 签名失效、`2483` 滑块验证及 `statusCode 10202/10216/10221`，检测限流响应头，并按月核算 USD 调用成本。
 
