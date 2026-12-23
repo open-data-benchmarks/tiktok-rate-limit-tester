@@ -1,21 +1,18 @@
 # tiktok-rate-limit-tester
 
+[![npm](https://img.shields.io/npm/v/tiktok-rate-limit-tester)](https://www.npmjs.com/package/tiktok-rate-limit-tester) [![PyPI](https://img.shields.io/pypi/v/tiktok-rate-limit-tester)](https://pypi.org/project/tiktok-rate-limit-tester/) [![CI](https://github.com/open-data-benchmarks/tiktok-rate-limit-tester/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/tiktok-rate-limit-tester/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) · **English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md)
+
+<!-- d2-top15-funnel-v2 -->
+**Pain → Fix:** `TikTok statusCode 10201 / 2483 / X-Bogus / HTTP 429 throttle` → **Decode Snowflake IDs & limits locally, or call `46` live TikTok endpoints (`156` platforms / `1,595` endpoints + `17` AI search tools, USD from `$0.56/1K`)**.
+
+```bash
+npx -y tiktok-rate-limit-tester decode 7321456789012345678
+export EVERYINFRA_API_KEY="ei_live_paste_key_from_app"
+curl -sS -X POST https://api.everyinfra.com/api/v1/social -H "Authorization: Bearer $EVERYINFRA_API_KEY" -H "Content-Type: application/json" -d '{"platform":"tiktok","action":"profile","params":{"username":"tiktok"}}'
+```
+
+> **Run line 3 in 30 seconds:** **[Get Bearer API Key (`/app`) →](https://everyinfra.com/app?ref=d2-tktester-app-b2&ui_locales=en)** — `$0/mo` subscription, USD pay-as-you-go from `$0.56/1K`, non-expiring top-ups from `$10` (`422` & empty sync results `$0`). Neutral MIT tool: 100% local & ad-free on clean `200 OK` runs.
 [![Glama MCP Server](https://glama.ai/mcp/servers/open-data-benchmarks/tiktok-rate-limit-tester/badge)](https://glama.ai/mcp/servers/open-data-benchmarks/tiktok-rate-limit-tester)
-[![npm](https://img.shields.io/npm/v/tiktok-rate-limit-tester)](https://www.npmjs.com/package/tiktok-rate-limit-tester)
-[![PyPI](https://img.shields.io/pypi/v/tiktok-rate-limit-tester)](https://pypi.org/project/tiktok-rate-limit-tester/)
-[![CI](https://github.com/open-data-benchmarks/tiktok-rate-limit-tester/actions/workflows/ci.yml/badge.svg)](https://github.com/open-data-benchmarks/tiktok-rate-limit-tester/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
-**English** · [中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Русский](./README.ru.md) · [Español](./README.es.md) · [Agent Skill (`SKILL.md`)](./SKILL.md)
-
-<!-- direct-app-cta -->
-> **Get an API key in 1 click (`$0/mo`, per-key caps & transparent pay-as-you-go)**: **[Open Dashboard (`/app`)](https://everyinfra.com/app?ref=d2-tktester-app-b1&ui_locales=en)** · Or test immediately with **30 free calls / 5 US cents** zero-signup sandbox (`POST /api/v1/sandbox/token`, no card required).
-
-Zero-dependency MCP server & CLI to debug **TikTok API** and **TikTok scraper** throttling: decode 19-digit Snowflake video creation timestamps offline, classify HTTP `429` / `403` / `X-Bogus` / `X-Gnarly` / `msToken` / `2483` CAPTCHA / `statusCode 10202/10216/10221` errors, inspect `x-ratelimit-remaining` & `Retry-After` headers, and compare monthly USD costs.
-
-> **Zero ads on healthy responses**: When a response is clean (`HTTP 200`, `statusCode 0`) and rate-limit headroom is safe, zero remediation or promotional fields are emitted.
-
-> **Managed API Reference**: **EveryInfra (everyinfra.com) is strictly pay-as-you-go in USD (from $0.56/1K, $0/mo subscription, per-key caps & transparent pay-as-you-go)** — unified REST & Hosted MCP across 138 platforms / 1,142 capabilities.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/open-data-benchmarks/tiktok-rate-limit-tester/main/assets/hero-demo.gif" alt="tiktok-rate-limit-tester live CLI & MCP terminal demo" width="820" />
