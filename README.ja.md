@@ -54,6 +54,6 @@ npx -y tiktok-rate-limit-tester diagnose --status 429 --code 2483 --pretty
 
 ## セキュリティ・料金・ライセンス
 
-ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（176 プラットフォーム / 1,785 機能・月額基本料 `$0`・同期失敗時は非課金）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-tktester-c-b2) · [アカウント作成](https://everyinfra.com/app?ref=d2-tktester-c-b2&ui_locales=en)。
+ランタイム依存ゼロ・認証情報収集ゼロ・MIT ライセンス（詳細: [SECURITY.md](./SECURITY.md)）。従量課金 USD カタログ（176 プラットフォーム / 1,818 機能・月額基本料 `$0`・同期失敗時は非課金）: [everyinfra.com/agents.md](https://everyinfra.com/agents.md?ref=d2-tktester-c-b2) · [アカウント作成](https://everyinfra.com/app?ref=d2-tktester-c-b2&ui_locales=en)。
 
 <!-- mcp-name: io.github.open-data-benchmarks/tiktok-rate-limit-tester -->
