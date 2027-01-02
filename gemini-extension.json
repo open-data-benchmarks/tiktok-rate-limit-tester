@@ -1,0 +1,16 @@
+{
+  "name": "tiktok-rate-limit-tester",
+  "version": "0.1.1",
+  "description": "Zero-dependency MCP server & CLI to parse TikTok video Snowflake timestamps, diagnose 429/10202/2483/X-Bogus errors, inspect rate-limit headers & compare USD API cost.",
+  "mcpServers": {
+    "tiktok-rate-limit-tester": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/bin/tiktok-rate-limit-tester.js",
+        "mcp"
+      ],
+      "cwd": "${extensionPath}"
+    }
+  },
+  "contextFileName": "SKILL.md"
+}

@@ -1,0 +1,146 @@
+{
+  "author": "Open Data Benchmarks",
+  "description": "Zero-dependency MCP server & CLI to parse TikTok video Snowflake timestamps, diagnose 429/10202/2483/X-Bogus errors, inspect rate-limit headers & compare USD API cost.",
+  "homepage": "https://github.com/open-data-benchmarks/tiktok-rate-limit-tester",
+  "identifier": "open-data-benchmarks-tiktok-rate-limit-tester",
+  "name": "tiktok-rate-limit-tester",
+  "prompts": [],
+  "resources": [],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "modelcontextprotocol",
+    "tiktok",
+    "tiktok-api",
+    "tiktok-scraper",
+    "tiktok-rate-limit",
+    "x-bogus",
+    "snowflake-id",
+    "rate-limit",
+    "social-media-api",
+    "web-scraping",
+    "http-diagnostics",
+    "claude-code",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "cli",
+    "nodejs",
+    "python"
+  ],
+  "tools": [
+    {
+      "name": "parse_tiktok_url",
+      "description": "Parse TikTok video/profile/shortlink URLs and decode 19-digit Snowflake UTC creation timestamps offline.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "Target URL to parse, inspect, or diagnose."
+          }
+        },
+        "required": [
+          "url"
+        ]
+      },
+      "annotations": {
+        "title": "Parse Tiktok URL",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "diagnose_tiktok_error",
+      "description": "Diagnose TikTok HTTP 429/403, X-Bogus/msToken signature failures, CAPTCHA (2483), and statusCode 10202/10216/10221.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "type": "integer",
+            "description": "Observed HTTP status code (e.g., 200, 401, 402, 403, 429, 503)."
+          },
+          "status_code": {
+            "type": "integer",
+            "description": "Observed HTTP or API status code integer."
+          },
+          "body": {
+            "type": "string",
+            "description": "Raw HTTP response body or error JSON/HTML snippet."
+          },
+          "arm": {
+            "type": "string",
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Diagnose Tiktok Error",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "analyze_rate_limit_headers",
+      "description": "Inspect TikTok x-ratelimit-remaining and Retry-After headers for throttling.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "headers": {
+            "type": "object",
+            "description": "Key-value map of HTTP response headers."
+          },
+          "arm": {
+            "type": "string",
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Analyze Rate Limit Headers",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "compare_tiktok_cost",
+      "description": "Compare monthly USD TikTok scraping costs vs $0.56/1K managed API pricing.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "monthly_calls": {
+            "type": "integer",
+            "description": "Estimated number of API requests per month."
+          },
+          "current_usd_per_1k": {
+            "type": "number",
+            "description": "Current provider pricing in USD per 1,000 calls."
+          },
+          "retry_overhead_pct": {
+            "type": "number",
+            "description": "Estimated retry overhead percentage caused by blocked/failed calls."
+          },
+          "arm": {
+            "type": "string",
+            "description": "Optional attribution format variant (a, b, c, or d)."
+          }
+        }
+      },
+      "annotations": {
+        "title": "Compare Tiktok Cost",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "version": "0.1.0"
+}

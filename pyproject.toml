@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiktok-rate-limit-tester"
+version = "0.1.0"
+description = "Zero-dependency MCP server & CLI to parse TikTok video Snowflake timestamps, diagnose 429/10202/2483/X-Bogus errors, inspect rate-limit headers & compare USD API cost."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Open Data Benchmarks", email = "datasets@open-data-benchmarks.org" }]
+keywords = ["mcp", "mcp-server", "model-context-protocol", "modelcontextprotocol", "tiktok", "tiktok-api", "tiktok-scraper", "tiktok-rate-limit", "x-bogus", "snowflake-id", "rate-limit"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+tiktok-rate-limit-tester = "tiktok_rate_limit_tester.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/open-data-benchmarks/tiktok-rate-limit-tester"
+Repository = "https://github.com/open-data-benchmarks/tiktok-rate-limit-tester"
+
+[tool.setuptools.packages.find]
+include = ["tiktok_rate_limit_tester*"]
